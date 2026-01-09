@@ -1,8 +1,8 @@
 import { useState, useEffect } from 'react';
 import axios from 'axios';
 
-const INVENTORY_API = 'http://localhost:3002/api/inventory';
-const BOOKS_API = 'http://localhost:3001/api/books';
+const INVENTORY_API = `${import.meta.env.VITE_INVENTORY_API_URL}/api/inventory`;
+const BOOKS_API = `${import.meta.env.VITE_API_URL}/api/books`;
 
 function InventoryPage() {
   const [inventory, setInventory] = useState([]);

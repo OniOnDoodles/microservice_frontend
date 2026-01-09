@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import axios from 'axios';
 
-const API_URL = 'http://localhost:3001/api/books';
+const API_URL = `${import.meta.env.VITE_API_URL}/api/books`;
 
 function BooksPage() {
   const [books, setBooks] = useState([]);
